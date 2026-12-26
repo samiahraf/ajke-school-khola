@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Noto Sans Bengali", sans-serif; background: #f4f7f4; color: #14231a; }
+main { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { font-size: 1.6rem; margin: 8px 0; }
+#lang { font-size: 1rem; padding: 8px 14px; border: 2px solid #1b6b3a; border-radius: 999px; background: #fff; color: #1b6b3a; cursor: pointer; }
+#today { background: #fff; border-radius: 16px; padding: 20px; margin: 12px 0; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+#date-line { margin: 0; color: #4a5a50; font-size: 1.05rem; }
+#verdict { font-size: 2.2rem; font-weight: 800; margin: 10px 0 4px; line-height: 1.25; }
+#verdict.open { color: #1b6b3a; }
+#verdict.closed { color: #b3261e; }
+#reason { font-size: 1.2rem; margin: 4px 0; }
+#moon { background: #fff7e0; border-radius: 8px; padding: 8px 12px; }
+.facts p { font-size: 1.1rem; margin: 8px 0 0; }
+#scope { font-weight: 600; }
+#stamp, footer { color: #4a5a50; font-size: .95rem; }
+h2 { margin: 28px 0 8px; font-size: 1.25rem; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { background: #fff; border-radius: 10px; padding: 10px 14px; margin: 6px 0; display: flex; justify-content: space-between; gap: 12px; }
+li .when { color: #4a5a50; white-space: nowrap; }
+li.past { opacity: .55; }

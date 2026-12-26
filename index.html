@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>আজকে স্কুল খোলা? — Ajke School Khola</title>
+<meta name="description" content="Open it and it instantly says whether school is open today in Bangladesh (2027 calendar), the next school day, and days to the next long break. Bangla first, offline, no typing.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">আজকে স্কুল খোলা?</h1>
+    <button id="lang" type="button" aria-label="Switch language">English</button>
+  </header>
+
+  <section id="today" aria-live="polite">
+    <p id="date-line"></p>
+    <p id="verdict"></p>
+    <p id="reason"></p>
+    <p id="moon" hidden></p>
+    <div class="facts">
+      <p id="next-school"></p>
+      <p id="next-break"></p>
+    </div>
+  </section>
+
+  <p id="scope"></p>
+  <p id="stamp"></p>
+
+  <section id="year">
+    <h2 id="breaks-title"></h2>
+    <ul id="breaks"></ul>
+    <h2 id="oneday-title"></h2>
+    <ul id="oneday"></ul>
+    <h2 id="exams-title"></h2>
+    <ul id="exams"></ul>
+  </section>
+
+  <footer><p id="foot"></p></footer>
+</main>
+<script src="calendar.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
